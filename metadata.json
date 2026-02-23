@@ -1,0 +1,5 @@
+{
+  "name": "Mandi Grills & Panchathantra",
+  "description": "Premium Mandi and Biryani restaurant in Nalgonda, Telangana offering authentic flavors and a 5-star dining experience.",
+  "requestFramePermissions": ["geolocation"]
+}
